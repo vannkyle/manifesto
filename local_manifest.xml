@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<manifest>
+
+        <remote name="xavero"
+        fetch="https://github.com/xaveroprjkt" />
+
+        <project path="device/xiaomi/gale" name="device_xiaomi_gale" remote="xavero" revision="afterlife" />
+
+</manifest>
